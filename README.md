@@ -6,6 +6,8 @@ HR exports employee data from several systems. It arrives messy, and someone cop
 
 ![Sample salary slip](images/sample_slip.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Results (November 2026 pay month)
 
 | What | Result |
